@@ -7,7 +7,6 @@ Công cụ: Claude Code (Claude Opus 5.5), chạy trong repo này. Khai thật: 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 |---|---|---|
 | Chọn bài B · Harbor Docs và chốt loại B2B | AI đề xuất, tôi duyệt | Đối chiếu ba câu hỏi: người ký là doanh nghiệp, người dùng là nhân viên của họ, không có trung gian → B2B, không phải B2B2C |
-| Bảng bộ chỉ số B2B ở Trạm 1 | AI soạn | AI không đọc được deck Day 27 trên LMS; tôi phải đối chiếu lại với slide "Bộ chỉ số B2C / B2B / B2B2C" và thêm dòng còn thiếu |
 | Chọn 7 chỉ số, phân tầng 2 báo sớm · 3 vận hành · 2 kết quả | AI soạn, tôi quyết | Từ chối thêm "NPS" và "số cuộc họp được ghi" vì không viết được cột `predicts` có độ trễ; giữ O2 làm chỉ số chi phí AI đọc theo tuần, trước khi lãi gộp tháng hiện ra |
 | Phép tính hoàn vốn G2 (47 triệu ÷ 3,6 triệu ≈ 13,1 tháng) | AI tính, tôi kiểm | Tự bấm lại: 40 × 90.000 = 3.600.000; 47.000.000 ÷ 3.600.000 = 13,06. Phát hiện chính kế hoạch Khối 1 đã trượt mục tiêu 12 tháng, nên mức kế hoạch chỉ được VÀNG |
 | Ngưỡng O2 ≤ 22.000đ và O3 ≥ 44 ghế | AI tính, tôi kiểm | Kiểm ngược: 40 × (120.000 − 22.000) = 3.920.000 → 11,99 tháng; 44 × 90.000 = 3.960.000 → 11,9 tháng; 43 ghế ra 12,1 tháng nên phải làm tròn lên 44 |
