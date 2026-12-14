@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Ngày tới giá trị đầu tiên, đang 41 ngày (trung vị 5 khách chạy thử, khách P6 đã 46 ngày vẫn chưa đạt), ĐỎ so với ngưỡng đỏ > 34 ngày.
+- Luật chạy đầu tiên: Luật 1, vì 2 khách gần nhất trong Khối 2 (P5 67 ngày, P6 > 46 ngày) đều vượt ngưỡng đỏ 34 ngày của L1; L2 cũng đỏ (44,2% < 70%) nhưng mới có 1 lần đo, chưa đủ 3 tuần để Luật 2 chạy.
+- Tôi sẽ KHÔNG: giảm giá, tặng tháng miễn phí hay hứa thêm tính năng cho khách chưa thấy giá trị; việc cần làm là đưa họ tới cuộc họp thật đầu tiên trong 5 ngày.
